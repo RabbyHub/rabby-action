@@ -11,7 +11,6 @@
   },
   "devDependencies": {
     "@babel/preset-env": "^7.19.1",
-    "@debank/common": "^0.3.60",
     "@rabby-wallet/rabby-api": "0.9.19",
     "@rabby-wallet/rabby-security-engine": "2.0.7",
     "@types/jest": "^29.0.3",
@@ -39,7 +38,6 @@
     "prepare": "husky install"
   },
   "peerDependencies": {
-    "@debank/common": "*",
     "@rabby-wallet/rabby-api": "*",
     "@rabby-wallet/rabby-security-engine": "*",
     "bignumber.js": "*",
