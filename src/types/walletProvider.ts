@@ -3,16 +3,16 @@ import {
   TxPushType,
   ExplainTxResponse,
   BasicDappInfo,
+  Chain,
 } from '@rabby-wallet/rabby-api/dist/types';
 import { ParsedActionData } from './parsedActionData';
 import { ActionRequireData } from './actionRequireData';
-import { CHAINS_ENUM, Chain } from '@debank/common';
 
 export interface ConnectedSite {
   origin: string;
   icon: string;
   name: string;
-  chain: CHAINS_ENUM;
+  chain: string;
   e?: number;
   isSigned: boolean;
   isTop: boolean;
@@ -88,7 +88,7 @@ export type WalletProvider = {
     nonce: number
   ) => Promise<any[]>;
   findChain: (params: {
-    enum?: CHAINS_ENUM | string | null;
+    enum?: string | null;
     id?: number | null;
     serverId?: string | null;
     hex?: string | null;

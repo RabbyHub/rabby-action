@@ -1,7 +1,7 @@
 export default {
   testEnvironment: 'jsdom',
   transformIgnorePatterns: [
-    '<rootDir>/node_modules/(?!@debank|@rabby-wallet|p-|@vespaiach)',
+    '<rootDir>/node_modules/(?!@rabby-wallet|p-|@vespaiach)',
   ],
   resetMocks: false,
   transform: {
