@@ -9,9 +9,7 @@ const ETH_CHAIN: Chain = {
   serverId: 'eth',
   name: 'Ethereum',
   hex: '0x1',
-  // Older rabby-api releases (like the 0.9.19 devDependency) type this as
-  // @debank/common's enum when that package can be resolved.
-  enum: 'ETH' as Chain['enum'],
+  enum: 'ETH',
   network: '1',
   nativeTokenSymbol: 'ETH',
   nativeTokenLogo:
